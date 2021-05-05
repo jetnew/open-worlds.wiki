@@ -1,16 +1,16 @@
 ## Overview
 * [Home](Home)
 * [Gameplay](Gameplay)
-* [Deploying an Agent](Deploying-an-agent)
+* [Deploying an Agent](Deploying-an-Agent)
 
 ## About
 * [Why?](Why)
-* [Future Work](Future-work)
+* [Future Work](Future-Work)
 * [Contact](Contact)
 
 ## Development
-* [Game Mechanics](Game-mechanics)
+* [Game Mechanics](Game-Mechanics)
 * [Deployment](Deployment)	
-* [User Interface](User-interface)
+* [Interface](Interface)
 * [Codebase](Codebase)
 
