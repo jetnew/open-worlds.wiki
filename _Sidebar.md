@@ -1,4 +1,5 @@
 # Overview
+* [Home](Home)
 * [Gameplay](Gameplay)
 * [Deploying an Agent](Deploying-an-agent)
 
