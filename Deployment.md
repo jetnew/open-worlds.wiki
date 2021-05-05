@@ -9,13 +9,6 @@ Set web concurrency to 1 ([source](https://stackoverflow.com/questions/44292627/
 ```
 heroku config:set -a <game server> WEB_CONCURRENCY=1
 ```
-Use 2 procfiles for game and agent servers ([source](https://elements.heroku.com/buildpacks/heroku/heroku-buildpack-multi-procfile)):
-```
-heroku buildpacks:add -a <game server> heroku-community/multi-procfile
-heroku buildpacks:add -a <agent server> heroku-community/multi-procfile
-heroku config:set -a <game server> PROCFILE=Procfile
-heroku config:set -a <agent server> PROCFILE=agent/Procfile
-```
 
 ## Agent Deployment
 [open-worlds-agents](https://github.com/jetnew/open-worlds-agents)
