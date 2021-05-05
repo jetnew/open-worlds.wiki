@@ -3,27 +3,14 @@
 
  [Deploying an Agent](Deploying-an-agent)
 
- [Features](Features)
+# Development
+ [Game Mechanics](Game-mechanics)
 
-# Test Design	
- [Interfaces](Interfaces)
+ [Game Deployment](Game-deployment)	
 
- [XML specification](XML-specification)	
+ [Game User Interface](Game-user-interface)
 
- [Test_create tool](Test_create-tool)	
+ [Codebase](Codebase)
 
-# Running a test	
- [Local test](Local-test)	
-
- [Remote test](Remote-test)	
-
- [Pooling tests](Pooling-tests)	
-
- [Sample rate](Sample-rate)	
-
-# Other	
- [Analysis and diagnostics](Analysis-and-diagnostics)	
-
- [Troubleshooting](Troubleshooting)
 
   
