@@ -1,9 +1,9 @@
 # Overview
-### [Quick start](Quick-start)	 
+### [Gameplay](Gameplay)
 
- [Examples](Examples)
+ [Deploying an Agent](Deploying-an-agent)
 
- [Features](Features)	
+ [Features](Features)
 
 # Test Design	
  [Interfaces](Interfaces)
