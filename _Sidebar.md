@@ -5,8 +5,8 @@
 
 # Development
 * [Game Mechanics](Game-mechanics)
-* [Game Deployment](Game-deployment)	
-* [Game User Interface](Game-user-interface)
+* [Deployment](Deployment)	
+* [User Interface](User-interface)
 * [Codebase](Codebase)
 
 
