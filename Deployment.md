@@ -15,7 +15,7 @@ heroku config:set -a <game server> WEB_CONCURRENCY=1
 
 To stop a Heroku dyno:
 ```
-heroku ps:stop web.1 -a open-worlds-agents
+heroku ps:scale web=0 -a open-worlds-agents
 ```
 
 ## User Interface Deployment
