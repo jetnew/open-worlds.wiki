@@ -13,5 +13,10 @@ heroku config:set -a <game server> WEB_CONCURRENCY=1
 ## Agent Deployment
 [open-worlds-agents](https://github.com/jetnew/open-worlds-agents)
 
+To stop a Heroku dyno:
+```
+heroku ps:stop web.1 -a open-worlds-agents
+```
+
 ## User Interface Deployment
 [Streamlit Sharing](http://share.streamlit.io/)
